@@ -10,5 +10,5 @@
 # 環境
 Elm 0.19.1 + Haskell 8.8.4 (servant) + Postgres 13.1
 
-## 参考
+# 参考
 [【超入門】20分でLaravel開発環境を爆速構築するDockerハンズオン](https://qiita.com/ucan-lab/items/56c9dc3cf2e6762672f4)
