@@ -6,6 +6,7 @@
 * コンテナを閉じる
 ```docker-compose down```
 * コンテナに入る
+```exec winpty bash```
 ```docker-compose exec app bash```
 
 ## 参考
