@@ -1,8 +1,12 @@
 # ローカル環境
-* docker起動
+* コンテナ起動
 ```docker-compose up -d --build```
 * アクセス
 「localhost:8080」ではなく、dockerのアドレスにアクセスする必要がある
+* コンテナを閉じる
+```docker-compose down```
+* コンテナに入る
+```docker-compose exec app bash```
 
 ## 参考
 [Dockerでrunしたnginxにアクセスできない](https://qiita.com/koneko59/items/e83157094e2f745dfe6a)
