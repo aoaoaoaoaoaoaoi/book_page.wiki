@@ -14,3 +14,10 @@
 [Haskell Servant 入門 (Hello world)](https://qiita.com/algas/items/c76df85292e4e3fb83fd)<br>
 [WindowsでHaskellを扱う時によく遭遇するエラーと対処法](https://haskell.jp/blog/posts/2017/windows-gotchas.html)<br>
 [What might cause “commitAndReleaseBuffer: invalid argument (invalid character)” when using pandoc as a library?](https://stackoverflow.com/questions/63746826/what-might-cause-commitandreleasebuffer-invalid-argument-invalid-character)<br>
+
+# 3月1日
+参考のコードが同じ「Haskell＋Elm＋Docker」<br>
+```stack exec```するときに引数を追加して、Haskell側で```staticPath <- head <$> getArgs```で引数を取得していそうなので真似る試み
+
+## 参考
+[DockerDemo](https://github.com/CarstenKoenig/DockerDemo)
