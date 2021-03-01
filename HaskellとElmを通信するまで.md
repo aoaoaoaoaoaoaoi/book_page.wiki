@@ -17,7 +17,8 @@
 
 # 3月1日
 参考のコードが同じ「Haskell＋Elm＋Docker」<br>
-```stack exec```するときに引数を追加して、Haskell側で```staticPath <- head <$> getArgs```で引数を取得していそうなので真似る試み
+```stack exec```するときに引数を追加して、Haskell側で```staticPath <- head <$> getArgs```で引数を取得していそうなので真似る試み<br>
+→HTMLを生成しているようにみえるのでやめた
 
 ## 参考
 [DockerDemo](https://github.com/CarstenKoenig/DockerDemo)
