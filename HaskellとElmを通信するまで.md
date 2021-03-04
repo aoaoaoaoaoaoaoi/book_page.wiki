@@ -22,3 +22,9 @@
 
 ## 参考
 [DockerDemo](https://github.com/CarstenKoenig/DockerDemo)
+
+# 3月4日
+基本的にWarpで開発して、nginxは必要であればという感じらしいのでWarpで進める<br>
+
+## 参考
+[How to deploy Servant on a server?](https://github.com/haskell-servant/servant/issues/469)
