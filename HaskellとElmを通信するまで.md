@@ -31,6 +31,6 @@
 
 # 3月7日
 ## 参考
-[elm & servantでwebアプリ - その１．servant導入](https://qiita.com/niruneru/items/e85e7f22bc0192892466)
-[elm & servantでwebアプリ - その４．CSS・javascriptの読み込み](https://qiita.com/niruneru/items/880bc1a0649c92a158aa)
+[elm & servantでwebアプリ - その１．servant導入](https://qiita.com/niruneru/items/e85e7f22bc0192892466)<br>
+[elm & servantでwebアプリ - その４．CSS・javascriptの読み込み](https://qiita.com/niruneru/items/880bc1a0649c92a158aa)<br>
 [Elm と Haskell で作る ToDo アプリ](https://matsubara0507.github.io/posts/2017-12-13-elm-and-haskell-for-elmer.html)
