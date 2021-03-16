@@ -4,3 +4,16 @@ Warpのwebサーバとは別にDBサーバが必要なのでdockerを戻した
 ## 参考
 [servant+persistentを利用する](https://qiita.com/jabaraster/items/e8ebbe6d25b535947aba)<br>
 [Haskell Servant 入門 (Database)](https://qiita.com/algas/items/5a6e570028d95b5dac1b)
+
+# 3月16日
+* ビルド時にエラー
+cabelファイルのlibraryに記載のファイルを変更<br>
+依存関係を変更<br>
+
+* ```stack build``` 時のpostgresを入れるときに ```the program 'pg_config' is required but it could not be found```
+依存関係が足りていない？<br>
+cabelファイルを参照しているはずでparsistantの依存関係は入っているはずなので別原因かもしれない
+
+## 参考
+https://github.com/jabaraster/servant-persistent-sample/blob/7b9a086fc8cbd2742bed7758fd5618a1fe2252e9/servant-sample.cabal
+[【Haskell】Persistentをstack installするときに発生するエラー対処。>=0.9.0 is required but it could not be found.](https://qiita.com/moriwm77/items/aebda67739d8651ae21f)
