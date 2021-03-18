@@ -25,3 +25,9 @@ https://hackage.haskell.org/package/postgresql-libpq
 ## 参考
 [Haskell and postgresql - build error “The program pg_config is required but it could not be found.”](https://stackoverflow.com/questions/59424560/haskell-and-postgresql-build-error-the-program-pg-config-is-required-but-it-c)<br>
 [Windowsで Haskellの persistent-postgresqlモジュールをインストールする方法](https://horiuchi.hateblo.jp/entry/20130108/1357630316)
+
+# 3月18日
+```pg_config``` がないというエラーはなくなった<br>
+```Missing (or bad) C library: libpq``` というエラーがでる<br>
+存在はしているので、ファイルが違う？<br>
+
