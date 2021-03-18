@@ -30,4 +30,5 @@ https://hackage.haskell.org/package/postgresql-libpq
 ```pg_config``` がないというエラーはなくなった<br>
 ```Missing (or bad) C library: libpq``` というエラーがでる<br>
 存在はしているので、ファイルが違う？<br>
+64bitを入れてみて動く確認
 
