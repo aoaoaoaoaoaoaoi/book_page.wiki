@@ -35,8 +35,11 @@ https://hackage.haskell.org/package/postgresql-libpq
 # 3月22日
 ```libpq``` のみ64bitにしたら動いた<br>
 hファイルがないと言われたので、Postgresの中にあるincludeを全てコピーした<br>
-次に ```<command line>: addDLL: ～\stack\～\mingw\lib``` というエラーが出ている
+次に ```<command line>: addDLL: ～\stack\～\mingw\lib``` というエラーが出ている<br>
+分からないのでyesodでするかという気持ちになっている [YesodでpostgreSQLを使う Haskell stack](http://blog.livedoor.jp/rtabaladi_58/archives/58083990.html)
 
 ## 参考
 [Can't find the 'libpq-fe.h header when trying to install pg gem](https://stackoverflow.com/questions/6040583/cant-find-the-libpq-fe-h-header-when-trying-to-install-pg-gem)<br>
-[How to install libpq-dev package for windows](https://stackoverflow.com/questions/38341725/how-to-install-libpq-dev-package-for-windows)
+[How to install libpq-dev package for windows](https://stackoverflow.com/questions/38341725/how-to-install-libpq-dev-package-for-windows)<br>
+[Native dependencies on Windows with stack](https://discourse.haskell.org/t/native-dependencies-on-windows-with-stack/1028)<br>
+["can't load .so/.DLL" error with Symbol not found while installing optparse-applicative-0.13.2.0 dependency on mac via Stack for Hakyll stack install hakyll #3559](https://github.com/commercialhaskell/stack/issues/3559)
