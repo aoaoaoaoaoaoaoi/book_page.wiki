@@ -32,3 +32,11 @@ https://hackage.haskell.org/package/postgresql-libpq
 存在はしているので、ファイルが違う？<br>
 64bitを入れてみて動く確認
 
+# 3月22日
+```libpq``` のみ64bitにしたら動いた<br>
+hファイルがないと言われたので、Postgresの中にあるincludeを全てコピーした<br>
+次に ```<command line>: addDLL: ～\stack\～\mingw\lib``` というエラーが出ている
+
+## 参考
+[Can't find the 'libpq-fe.h header when trying to install pg gem](https://stackoverflow.com/questions/6040583/cant-find-the-libpq-fe-h-header-when-trying-to-install-pg-gem)<br>
+[How to install libpq-dev package for windows](https://stackoverflow.com/questions/38341725/how-to-install-libpq-dev-package-for-windows)
