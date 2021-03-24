@@ -43,3 +43,9 @@ hファイルがないと言われたので、Postgresの中にあるincludeを�
 [How to install libpq-dev package for windows](https://stackoverflow.com/questions/38341725/how-to-install-libpq-dev-package-for-windows)<br>
 [Native dependencies on Windows with stack](https://discourse.haskell.org/t/native-dependencies-on-windows-with-stack/1028)<br>
 ["can't load .so/.DLL" error with Symbol not found while installing optparse-applicative-0.13.2.0 dependency on mac via Stack for Hakyll stack install hakyll #3559](https://github.com/commercialhaskell/stack/issues/3559)
+
+# 3月24日
+libを指定してみたが、エラー変わらず
+
+## 参考
+[Haskell Stack Persistent error, cannot find -llibpq](https://stackoverflow.com/questions/61988260/haskell-stack-persistent-error-cannot-find-llibpq)
